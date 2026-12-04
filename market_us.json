@@ -2,7 +2,7 @@
   {
     "name": "NYダウ(NY Dow Jones)",
     "value": "51,156.87",
-    "change": "-100.45",
+    "change": "-100.43",
     "changePercent": "-0.20%",
     "updated": "2026-12-04 (自動取得)",
     "sourceLabel": "Yahoo Finance",
@@ -28,10 +28,10 @@
   },
   {
     "name": "米国10年債券利回り",
-    "value": "4.923%",
-    "change": "-0.013",
+    "value": "5.076%",
+    "change": "+0.000",
     "changePercent": "",
-    "updated": "2026-12-01 (自動取得)",
+    "updated": "2026-12-04 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/%5ETNX/"
   }
