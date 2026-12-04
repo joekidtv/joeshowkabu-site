@@ -1,10 +1,10 @@
 [
   {
     "name": "日経平均株価",
-    "value": "61,609.90",
-    "change": "+977.17",
-    "changePercent": "+1.61%",
-    "updated": "2026-12-03 15:30 (自動取得)",
+    "value": "59,944.73",
+    "change": "-1,665.17",
+    "changePercent": "-2.70%",
+    "updated": "2026-12-05 15:30 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/%5EN225/"
   },
@@ -19,10 +19,10 @@
   },
   {
     "name": "米ドル/円",
-    "value": "160.52",
-    "change": "-0.24",
+    "value": "160.58",
+    "change": "-0.25",
     "changePercent": "-0.15%",
-    "updated": "2026-12-03 15:30 (自動取得)",
+    "updated": "2026-12-05 15:30 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/USDJPY=X/"
   },
