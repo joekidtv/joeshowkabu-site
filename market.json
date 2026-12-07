@@ -19,10 +19,10 @@
   },
   {
     "name": "米ドル/円",
-    "value": "160.58",
-    "change": "-0.25",
-    "changePercent": "-0.15%",
-    "updated": "2026-12-05 15:30 (自動取得)",
+    "value": "160.35",
+    "change": "-0.36",
+    "changePercent": "-0.22%",
+    "updated": "2026-12-08 15:30 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/USDJPY=X/"
   },
