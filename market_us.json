@@ -1,37 +1,37 @@
 [
   {
     "name": "NYダウ(NY Dow Jones)",
-    "value": "49,148.59",
-    "change": "-1,586.61",
-    "changePercent": "-3.13%",
-    "updated": "2026-12-11 (自動取得)",
+    "value": "48,993.88",
+    "change": "-154.72",
+    "changePercent": "-0.31%",
+    "updated": "2026-12-12 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/%5EDJI/"
   },
   {
     "name": "S&P500",
-    "value": "7,046.57",
-    "change": "-211.50",
-    "changePercent": "-2.91%",
-    "updated": "2026-12-11 (自動取得)",
+    "value": "7,066.17",
+    "change": "+19.60",
+    "changePercent": "+0.28%",
+    "updated": "2026-12-12 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   {
     "name": "NASDAQ",
-    "value": "23,334.34",
-    "change": "-729.04",
-    "changePercent": "-3.03%",
-    "updated": "2026-12-11 (自動取得)",
+    "value": "23,587.96",
+    "change": "+253.66",
+    "changePercent": "+1.09%",
+    "updated": "2026-12-12 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC/"
   },
   {
     "name": "米国10年債券利回り",
-    "value": "4.929%",
-    "change": "-0.008",
+    "value": "4.883%",
+    "change": "-0.046",
     "changePercent": "",
-    "updated": "2026-12-11 (自動取得)",
+    "updated": "2026-12-12 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/%5ETNX/"
   }
