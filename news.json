@@ -1,6 +1,30 @@
 [
   {
     "tag": "日本株",
+    "date": "2026-12-15",
+    "summary": "日経平均株価 57,564.61円(-2,249.43 / -3.76%)",
+    "instagram_url": "https://www.instagram.com/joeshowkabu/"
+  },
+  {
+    "tag": "米国株",
+    "date": "2026-12-15",
+    "summary": "NYダウ 48,993.88ドル(-154.72)、NASDAQ 23,587.96(+253.66)",
+    "instagram_url": "https://www.instagram.com/joeshowkabu/"
+  },
+  {
+    "tag": "為替",
+    "date": "2026-12-15",
+    "summary": "ドル円 161.74円(+0.03)",
+    "instagram_url": "https://www.instagram.com/joeshowkabu/"
+  },
+  {
+    "tag": "指標",
+    "date": "2026-12-15",
+    "summary": "日本10年金利 2.875% / 米10年金利 4.883%",
+    "instagram_url": "https://www.instagram.com/joeshowkabu/"
+  },
+  {
+    "tag": "日本株",
     "date": "2026-12-12",
     "summary": "日経平均株価 57,564.61円(-2,249.43 / -3.76%)",
     "instagram_url": "https://www.instagram.com/joeshowkabu/"
