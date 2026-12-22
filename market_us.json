@@ -1,28 +1,28 @@
 [
   {
     "name": "NYダウ(NY Dow Jones)",
-    "value": "49,574.63",
-    "change": "+600.84",
-    "changePercent": "+1.23%",
-    "updated": "2026-12-19 (自動取得)",
+    "value": "49,799.83",
+    "change": "+225.20",
+    "changePercent": "+0.45%",
+    "updated": "2026-12-22 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/%5EDJI/"
   },
   {
     "name": "S&P500",
-    "value": "7,301.33",
-    "change": "+104.73",
-    "changePercent": "+1.46%",
-    "updated": "2026-12-19 (自動取得)",
+    "value": "7,349.16",
+    "change": "+47.83",
+    "changePercent": "+0.66%",
+    "updated": "2026-12-22 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   {
     "name": "NASDAQ",
-    "value": "24,888.18",
-    "change": "+468.00",
-    "changePercent": "+1.92%",
-    "updated": "2026-12-19 (自動取得)",
+    "value": "25,017.28",
+    "change": "+129.10",
+    "changePercent": "+0.52%",
+    "updated": "2026-12-22 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC/"
   },
