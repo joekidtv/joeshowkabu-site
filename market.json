@@ -4,7 +4,7 @@
     "value": "61,060.46",
     "change": "+304.65",
     "changePercent": "+0.50%",
-    "updated": "2026-12-30 15:30 (自動取得)",
+    "updated": "2027-01-01 15:30 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/%5EN225/"
   },
@@ -19,10 +19,10 @@
   },
   {
     "name": "米ドル/円",
-    "value": "162.26",
-    "change": "-0.42",
-    "changePercent": "-0.26%",
-    "updated": "2026-12-30 15:30 (自動取得)",
+    "value": "162.75",
+    "change": "+0.37",
+    "changePercent": "+0.23%",
+    "updated": "2027-01-01 15:30 (自動取得)",
     "sourceLabel": "Yahoo Finance",
     "sourceUrl": "https://finance.yahoo.com/quote/USDJPY=X/"
   },
